@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@utility backface-hidden {
+  backface-visibility: hidden;
+}
+
+@utility preserve-3d {
+  transform-style: preserve-3d;
+}

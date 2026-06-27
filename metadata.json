@@ -1,0 +1,6 @@
+{
+  "name": "Paper Volleyball",
+  "description": "A 3D paper volleyball game featuring an AI opponent, realistic paper physics, custom power hits, court rushes, and persistent local scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
